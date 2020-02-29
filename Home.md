@@ -1,1 +1,2 @@
-Welcome to the green-stone wiki!
+# green-stone
+Simple state machine implementation.
